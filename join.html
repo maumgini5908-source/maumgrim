@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>회원가입 | 마음그림연구소</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="site-frame">
+  <header id="site-header"></header>
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <span class="eyebrow">JOIN</span>
+        <h1>회원가입</h1>
+        <p class="lead">회원으로 등록하시면 교육 일정과 모집 소식을 먼저 안내받으실 수 있습니다.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-wrap">
+        <form class="form-card" id="join-form" data-sheet="회원" data-success="회원가입 신청이 접수되었습니다. 확인 후 문자로 안내드리겠습니다. 감사합니다." novalidate>
+          <div class="row-2">
+            <div class="field">
+              <label for="j-name">이름<span class="req">*</span></label>
+              <input id="j-name" type="text" name="이름" required maxlength="30" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="j-phone">연락처<span class="req">*</span></label>
+              <input id="j-phone" type="tel" name="연락처" required placeholder="010-0000-0000" pattern="[0-9\-\s]{9,15}" autocomplete="tel">
+            </div>
+          </div>
+          <div class="row-2">
+            <div class="field">
+              <label for="j-email">이메일<span class="req">*</span></label>
+              <input id="j-email" type="email" name="이메일" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="j-birth">생년월일</label>
+              <input id="j-birth" type="date" name="생년월일">
+            </div>
+          </div>
+          <div class="field">
+            <label for="j-job">소속 / 직업</label>
+            <input id="j-job" type="text" name="소속/직업" maxlength="60" placeholder="예: 대학원생, 어린이집 교사, 상담사">
+          </div>
+          <div class="field" data-required-group="관심분야">
+            <span class="label">관심분야<span class="req">*</span></span>
+            <div class="choice-group">
+              <label><input type="checkbox" name="관심분야" value="자격연수"> 자격연수</label>
+              <label><input type="checkbox" name="관심분야" value="미술치료"> 미술치료</label>
+              <label><input type="checkbox" name="관심분야" value="심리상담"> 심리상담</label>
+              <label><input type="checkbox" name="관심분야" value="정서행동치료"> 정서행동치료</label>
+              <label><input type="checkbox" name="관심분야" value="집단치료"> 집단치료</label>
+              <label><input type="checkbox" name="관심분야" value="슈퍼비전"> 슈퍼비전</label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="j-route">알게 된 경로</label>
+            <select id="j-route" name="가입경로">
+              <option value="">선택해 주세요</option>
+              <option>지인 소개</option><option>인터넷 검색</option><option>블로그</option>
+              <option>인스타그램</option><option>기관 안내</option><option>기타</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <span class="label">개인정보 수집·이용 동의<span class="req">*</span></span>
+            <div class="consent-box">
+              <b>수집 항목</b> 이름, 연락처, 이메일, (선택) 생년월일, 소속/직업, 관심분야, 가입경로<br>
+              <b>수집 목적</b> 회원 관리, 교육·상담 신청 확인 및 안내, 교육 일정 공지<br>
+              <b>보유 기간</b> 회원 탈퇴 요청 시까지 (탈퇴 요청 시 지체 없이 파기)<br>
+              <b>보관 위치</b> 신청 정보는 Google 스프레드시트(Google LLC 클라우드, 국외 서버)에 저장됩니다.<br>
+              귀하는 동의를 거부할 권리가 있으며, 거부 시 회원가입이 제한됩니다.
+              자세한 내용은 <a href="privacy.html" target="_blank">개인정보처리방침</a>을 확인해 주세요.
+            </div>
+            <label class="agree"><input type="checkbox" name="개인정보동의" value="동의" required> 위 내용을 확인하였으며 개인정보 수집·이용에 동의합니다.</label>
+          </div>
+          <div class="field">
+            <label class="agree"><input type="checkbox" name="마케팅수신" value="동의"> (선택) 교육 일정·모집 소식을 문자/이메일로 받겠습니다.</label>
+          </div>
+
+          <div class="hp" aria-hidden="true"><label>웹사이트<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%">회원가입 신청</button>
+          <div class="form-msg" role="status" aria-live="polite"></div>
+          <p class="hint" style="font-size:.85rem;color:var(--muted);margin-top:14px">※ 본 홈페이지는 별도 로그인 없이 운영됩니다. 가입 정보는 연구소에서 확인 후 회원으로 등록되며, 수정·탈퇴는 전화로 요청해 주세요.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</div>
+</body>
+</html>

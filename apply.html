@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>교육·상담 신청 | 마음그림연구소</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="site-frame">
+  <header id="site-header"></header>
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <span class="eyebrow">APPLY</span>
+        <h1>교육 · 상담 신청</h1>
+        <p class="lead">신청서를 남겨 주시면 확인 후 1~2일 안에 연락드립니다.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-wrap">
+        <form class="form-card" id="apply-form" data-sheet="신청" data-success="신청이 접수되었습니다. 확인 후 1~2일 안에 연락드리겠습니다. 감사합니다." novalidate>
+          <div class="field">
+            <span class="label">신청 구분<span class="req">*</span></span>
+            <div class="choice-group">
+              <label><input type="radio" name="구분" value="교육(자격연수)" data-type="course" required> 교육 (자격연수)</label>
+              <label><input type="radio" name="구분" value="상담·치료" data-type="therapy"> 상담 · 치료</label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="a-item">신청 항목<span class="req">*</span></label>
+            <select id="a-item" name="신청항목" required></select>
+          </div>
+          <div class="row-2">
+            <div class="field">
+              <label for="a-name">신청자 이름<span class="req">*</span></label>
+              <input id="a-name" type="text" name="이름" required maxlength="30" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="a-phone">연락처<span class="req">*</span></label>
+              <input id="a-phone" type="tel" name="연락처" required placeholder="010-0000-0000" pattern="[0-9\-\s]{9,15}" autocomplete="tel">
+            </div>
+          </div>
+          <div class="field">
+            <label for="a-email">이메일</label>
+            <input id="a-email" type="email" name="이메일" autocomplete="email">
+          </div>
+
+          <div class="field" data-for-type="therapy" hidden>
+            <label for="a-target">상담 대상</label>
+            <select id="a-target" name="상담대상">
+              <option value="">선택해 주세요</option>
+              <option>본인 (성인)</option><option>자녀 (유아·아동)</option><option>자녀 (청소년)</option>
+              <option>부부 · 가족</option><option>기관 · 단체</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="a-when">희망 일정 / 연락 가능 시간</label>
+            <input id="a-when" type="text" name="희망일정" maxlength="100" placeholder="예: 평일 오후 4시 이후, 토요일 오전">
+          </div>
+          <div class="field">
+            <label for="a-memo">문의 내용</label>
+            <textarea id="a-memo" name="내용" maxlength="1000" placeholder="궁금한 점이나 요청 사항을 적어 주세요."></textarea>
+            <p class="hint" data-for-type="therapy" hidden>※ 개인적이고 민감한 고민은 이곳에 자세히 적지 않으셔도 됩니다. 첫 상담에서 안전하게 이야기 나눠요.</p>
+          </div>
+
+          <div class="field">
+            <span class="label">개인정보 수집·이용 동의<span class="req">*</span></span>
+            <div class="consent-box">
+              <b>수집 항목</b> 이름, 연락처, (선택) 이메일, 상담 대상, 희망 일정, 문의 내용<br>
+              <b>수집 목적</b> 교육·상담 신청 접수, 일정 조율 및 안내 연락<br>
+              <b>보유 기간</b> 신청일로부터 1년 (교육 수료 기록은 관련 법령에 따른 기간)<br>
+              <b>보관 위치</b> 신청 정보는 Google 스프레드시트(Google LLC 클라우드, 국외 서버)에 저장됩니다.<br>
+              귀하는 동의를 거부할 권리가 있으며, 거부 시 온라인 신청이 제한됩니다(전화 신청 가능).
+              자세한 내용은 <a href="privacy.html" target="_blank">개인정보처리방침</a>을 확인해 주세요.
+            </div>
+            <label class="agree"><input type="checkbox" name="개인정보동의" value="동의" required> 위 내용을 확인하였으며 개인정보 수집·이용에 동의합니다.</label>
+            <p class="hint">※ 만 14세 미만 아동의 상담은 보호자께서 신청해 주세요.</p>
+          </div>
+
+          <div class="hp" aria-hidden="true"><label>웹사이트<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%">신청서 보내기</button>
+          <div class="form-msg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</div>
+</body>
+</html>
